@@ -1,6 +1,8 @@
 Welcome to the conky-install wiki!
 
-This is not a wiki!
+Intended for a friend to help them install conky files to the correct directory (/etc/conky/filename)
 
-A Python script to install Conky system monitoring configuration files to the default directory /etc/conky
-Created for one single purpose, to help a friend. Turns out I learned something in the process.
+This code is not to be followed as any sort of example. Code is very messy and could be re-written with less code or using different methods but, I was having fun learning something in Python.
+
+So here it is.
+In all of it's dirtiness.
